@@ -11,6 +11,17 @@ app = FastAPI(title="Enterprise PromptOps Explorer", version="1.0.0")
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
 
+
+@app.middleware("http")
+async def fresh_session_responses(request: Request, call_next):
+    """Keep this research portal stateless and prevent stale browser assets."""
+    response = await call_next(request)
+    response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
+    response.headers["Pragma"] = "no-cache"
+    response.headers["Expires"] = "0"
+    response.headers["Clear-Site-Data"] = '"cache", "cookies", "storage"'
+    return response
+
 PAGES = {
     "dashboard": {"title": "Dashboard", "subtitle": "A practical map of enterprise PromptOps"},
     "enterprise": {"title": "Custom Enterprise Layer", "subtitle": "Governance controls above the PromptOps platform"},

@@ -72,6 +72,10 @@ app/static/css/site.css      Enterprise portal styling
 
 No database, authentication, live vendor API integration, provider execution, or persistent RBAC is included. Bootstrap is loaded from its CDN; the portal needs internet access only for that styling asset and the outbound official-reference links.
 
+## Fresh-session behavior
+
+The portal has no user account, cookies, database, local storage, session storage, or retained application session. Its responses use `no-store` cache headers and Clear-Site-Data instructions, so opening the portal in a new tab loads the current deployment rather than retained portal state. Browser controls and policies may still manage unrelated browser-wide data outside this local application.
+
 ## Source basis and limitations
 
 Vendor capability descriptions are based on the official documentation available during portal creation:

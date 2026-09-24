@@ -50,4 +50,14 @@ for (const [key, meta] of Object.entries(PAGE_META)) {
   console.log(`Generated public/${fileName}`);
 }
 
+// Clean up stale html files
+const validFiles = new Set(Object.keys(PAGE_META).map(k => k === 'dashboard' ? 'index.html' : `${k}.html`));
+for (const file of fs.readdirSync(publicDir)) {
+  if (file.endsWith('.html') && !validFiles.has(file)) {
+    fs.unlinkSync(path.join(publicDir, file));
+    console.log(`Removed stale public/${file}`);
+  }
+}
+
 console.log('Build completed successfully.');
+
