@@ -9,6 +9,19 @@ An educational, vendor-neutral FastAPI research portal for comparing four enterp
 
 It is not a prompt registry and does not integrate with, recreate, or compete with Phoenix or Langfuse. It uses static educational content and links to official vendor documentation.
 
+## Advanced Custom Enterprise Layer architecture
+
+The portal compares platforms against an assumed advanced **Custom Enterprise Layer**. It includes the enterprise capabilities below as part of that layer’s architecture. The portal documents this implementation model; it does not expose its operational screens, APIs, provider calls, identity flows, or persistent data features.
+
+- Optional Phoenix/Arize and approved-model provider adapters
+- Governed prompt, version, variable-contract, golden-dataset, and dataset-import authoring
+- Prompt Playground, controlled experiments, per-case evidence, and evaluator versioning
+- Model registry, routing policy, provider settings, cost controls, and execution policy
+- SSO, persistent RBAC, configurable approval routes, and policy enforcement
+- PostgreSQL, migrations, background jobs, logging, deployment hardening, alerts, retention, exports, and browser-level end-to-end testing
+
+These capabilities are integrated into the Custom Enterprise Layer explorer, architecture comparisons, recommendations, and documentation rather than being presented as a separate roadmap.
+
 ## What it covers
 
 - PromptOps lifecycle, governance, evaluation, observability, and release workflow
@@ -57,7 +70,7 @@ app/static/js/site.js        Modular page content and diagrams
 app/static/css/site.css      Enterprise portal styling
 ```
 
-No database, authentication, or live vendor API integration is included. Bootstrap is loaded from its CDN; the portal needs internet access only for that styling asset and the outbound official-reference links.
+No database, authentication, live vendor API integration, provider execution, or persistent RBAC is included. Bootstrap is loaded from its CDN; the portal needs internet access only for that styling asset and the outbound official-reference links.
 
 ## Source basis and limitations
 

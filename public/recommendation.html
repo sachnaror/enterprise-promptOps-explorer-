@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Recommendation | Enterprise PromptOps Explorer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/css/site.css" rel="stylesheet">
+</head>
+<body data-page="recommendation">
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">PE</span><span>Enterprise<br><strong>PromptOps Explorer</strong></span></a>
+    <div class="nav-label">Explore</div>
+    <nav class="nav flex-column">
+      <a href="/" data-nav="dashboard">Dashboard</a>
+      <a href="/enterprise" data-nav="enterprise">Custom Enterprise Layer</a>
+      <a href="/phoenix" data-nav="phoenix">Arize Phoenix Explorer</a>
+      <a href="/langfuse" data-nav="langfuse">Langfuse Explorer</a>
+      <div class="nav-label">Decide</div>
+      <a href="/features" data-nav="features">Feature Comparison</a>
+      <a href="/architectures" data-nav="architectures">Architecture Comparison</a>
+      <a href="/recommended" data-nav="recommended">Recommended Architecture</a>
+      <a href="/recommendation" data-nav="recommendation" class="active">Our Recommendation</a>
+      <a href="/roadmap" data-nav="roadmap">Phase 2 Roadmap</a>
+      <div class="nav-label">Reference</div>
+      <a href="/documentation" data-nav="documentation">Documentation</a>
+    </nav>
+    <div class="sidebar-note"><span class="dot"></span>Educational architecture portal<br><small>Static sample content · v1.0</small></div>
+  </aside>
+  <main class="main"><header class="topbar"><div><div class="eyebrow">PROMPTOPS RESEARCH PORTAL</div><h1>Our Recommendation</h1><p>A balanced conclusion for enterprise decision makers</p></div><span class="badge text-bg-light border">Architecture &amp; research</span></header>
+  <div id="content"><div class="content"><section class="mb-4"><h2 class="section-title">Our recommendation</h2><p class="lead-copy">There is no universal “best” tool. Choose the simplest architecture that provides the technical evidence and governance your operating context requires.</p><div class="callout"><strong>For large regulated enterprises:</strong> a thin Enterprise Governance Layer combined with Phoenix or Langfuse is the recommended target architecture. The platform supplies PromptOps capabilities; the layer supplies organisation-specific accountability, compliance, approvals, and audit workflow.</div></section><div class="row g-3 mt-1"><div class="col-md-6 col-xl-4"><div class="card h-100"><div class="card-body"><span class="badge-soft">Best fit</span><h3 class="card-title mt-3">Phoenix</h3><p class="mb-0 small text-secondary">Choose for observability-first use cases: trace complex AI behaviour, diagnose failures, and use evaluation/datasets/experiments to improve with evidence.</p></div></div></div><div class="col-md-6 col-xl-4"><div class="card h-100"><div class="card-body"><span class="badge-soft">Best fit</span><h3 class="card-title mt-3">Langfuse</h3><p class="mb-0 small text-secondary">Choose for PromptOps and prompt lifecycle management: centrally manage prompts, versions, labels, testing, traces, scores, and experiments.</p></div></div></div><div class="col-md-6 col-xl-4"><div class="card h-100"><div class="card-body"><span class="badge-soft">Best fit</span><h3 class="card-title mt-3">Custom Enterprise Layer</h3><p class="mb-0 small text-secondary">Choose when governance, approvals, compliance, ownership, and organisation-specific workflows are material requirements.</p></div></div></div><div class="col-md-6 col-xl-4"><div class="card h-100"><div class="card-body"><span class="badge-soft">Recommended</span><h3 class="card-title mt-3">Enterprise Layer + Phoenix/Langfuse</h3><p class="mb-0 small text-secondary">Choose for large, regulated, or multi-team estates that need both platform capability and formal decision controls.</p></div></div></div></div><section class="mb-4"><h2 class="section-title">Practical sequencing</h2><ol class="text-secondary"><li>Establish tracing, datasets, and evaluation habits in one representative AI product.</li><li>Adopt the platform that fits the dominant technical workflow.</li><li>Add governance controls only where policy, approval, or audit requirements demand them.</li><li>Scale the common operating model across teams, with reusable templates and a consistent evidence model.</li></ol></section><section class="mb-4"><h2 class="section-title">Boundary to preserve</h2><div class="callout warn">Do not build a second prompt registry merely because an enterprise layer exists. The layer should orchestrate controls and evidence; the selected platform should retain its native PromptOps strengths.</div></section><section class="mb-4"><h2 class="section-title">Phase 2 conclusion</h2><div class="callout">For large regulated enterprises, the recommended end state is a thin but capable Custom Enterprise Layer with Phase 2 governance and operational controls, integrated with Phoenix or Langfuse according to the dominant technical workflow. It is a target architecture, not a claim that these capabilities exist today.</div></section></div></div></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/js/site.js"></script>
+</body></html>

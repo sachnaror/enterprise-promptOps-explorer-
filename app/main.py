@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
@@ -30,6 +30,11 @@ async def dashboard(request: Request):
 @app.get("/health")
 async def health():
     return {"status": "ok", "application": "Enterprise PromptOps Explorer"}
+
+@app.get("/roadmap", include_in_schema=False)
+async def legacy_roadmap():
+    """Redirect the former standalone roadmap to the integrated enterprise layer."""
+    return RedirectResponse(url="/enterprise", status_code=307)
 
 @app.get("/{page}", response_class=HTMLResponse)
 async def page(request: Request, page: str):

@@ -1,0 +1,11 @@
+{
+  "name": "enterprise-promptops-explorer",
+  "version": "1.0.0",
+  "description": "Educational research portal for enterprise PromptOps operating models",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node build.js && npx -y firebase-tools@latest emulators:start --only hosting",
+    "deploy": "node build.js && npx -y firebase-tools@latest deploy --only hosting"
+  }
+}
